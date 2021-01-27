@@ -1,23 +1,30 @@
 # TL; DR 
-This project aims to create a more usable Flutter navigation and routing API through usability research.
+This project aims to create an easier to use Flutter navigation and routing API through usability research.
 
 # Motivation
-The Navigator 2.0 API in Flutter provides many desirable enhancements on the original Navigator API, but it’s also considered to be complex and hard to use by Flutter users. To simplify Navigator 2.0, the Flutter user community has started experimenting with alternate APIs. Flutter’s DevRel team has also explored potential simplifications via an experimental package called page_router. We would like to make sure these explorations are fruitful and converging on an API that strikes a good balance between usability and expressiveness. To achieve this outcome, we are following the user-centered design method in the API design process through scenario development and usability studies. 
+The Navigator 2.0 API in Flutter provides many desirable enhancements on the original Navigator API, but it’s also considered to be complex and hard to use by Flutter users. To simplify Navigator 2.0, the Flutter user community has started experimenting with alternate APIs. Flutter’s DevRel team has also explored potential simplifications via an experimental package called [page_router](https://github.com/johnpryan/page_router). We would like to make sure these explorations are fruitful and converging on an API that makes common navigation patterns straightforward to implement. To achieve this outcome, we are following the [User-Centered Design](https://www.usability.gov/what-and-why/user-centered-design.html) process to create a high-level navigation API for Flutter.
+
+# Goals
+* Create or endorse an easy-to-use package for implementing common navigation patterns, especially for use cases on the web. 
+* Establish a model API design process for Flutter’s future development
 
 # Planned work
-
-This project seeks to iteratively design an API for the purpose of simplifying the Navigator 2.0 API in common use cases. We will start with the work-in-progress page_router package as an initial prototype but also consider ideas and lessons learned from 3p packages created for the same purpose. We will employ a user-centered design process in this project, including needs identification, scenario development, prototyping, and usability evaluation.  
+  
+Our design process is [scenario-driven](https://speakerdeck.com/ijansch/scenario-driven-api-design) in order to simplify the API for the common navigation patterns and enable us to measure the developer experience of the proposed API concretely. Below is an overview of our planned activities:
 
 ## 1. Scenario development and validation
 
 We will create a set of app navigation scenarios, specified as storyboards, which the new API should allow the developer to implement easily. These scenarios should closely match what app users need in their multi-platform Flutter apps (e.g., mobile + web).
 
-Deliverable: 
-* Navigation scenarios catalog
+Status: work-in-progress
+
+Deliverable: Navigation scenario storyboards
 
 ## 2. Code snippets writing and critique
 
 We will write snippets for the common scenarios identified in the previous activity using one or more proposed high-level navigation and routing APIs. We’ll then critically examine the snippets based on an API usability framework to identify pros and cons of the APIs used. 
+
+Status: TODO
 
 Deliverables: 
 * Code snippets for 3 - 5 scenarios for each navigation package examined
@@ -27,8 +34,9 @@ Deliverables:
 
 We will recruit Flutter users to participate in a study where they will read code snippets written for a set of common navigation scenarios identified in the previous step using the page_router package. We might also include snippets written with a 3p package for the same scenarios for the purpose of making comparisons in this study. 
 
-Deliverables: 
-* Research report with recommendations on API and documentation improvements
+Status: TODO
+
+Deliverable: Research report with recommendations on API and documentation improvements
 
 ## 4. API usability testing + concept mapping
 
@@ -36,15 +44,16 @@ After iterating on the API design based on user feedback from the walkthrough st
 
 API usability testing simulates the process of learning a new API for the first time to implement a realistic feature and it offers an opportunity for the API designer to observe the participant’s thought process. 
 
-Deliverables: 
-* Research report with recommendations on API and documentation improvements
+Status: TODO
+
+Deliverable: Research report with recommendations on API and documentation improvements
 
 # Getting involved
 
-<!-- TODO: how can someone contribute to the project -->
+You can contribute to the project in the following ways:
 
-Participate in discussion: 
-* Scenarios 
-<!-- link to the discussion thread -->
-* API comparative analysis 
-<!-- link to the discussion thread -->
+1. Suggest a navigation package for us to study. We're aware of the following packages: auto_route, beamer, and flouter. 
+
+2. Contribute code snippets for one or more navigation scenarios.
+
+3. Engage in discussion about research findings and API design proposals.
