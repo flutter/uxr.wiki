@@ -56,4 +56,4 @@ You can contribute to the project in the following ways:
 
 2. Contribute code snippets for one or more navigation scenarios.
 
-3. Engage in discussion about research findings and API design proposals.
+3. Engage in [discussions](https://github.com/flutter/uxr/issues?q=is%3Aissue+is%3Aopen+label%3Anav2-api) about research findings and API design proposals.
