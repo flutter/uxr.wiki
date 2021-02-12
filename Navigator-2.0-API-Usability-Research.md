@@ -1,12 +1,18 @@
 # TL; DR 
-This project aims to create an easier to use Flutter navigation and routing API through usability research.
+This project aims to establish a usability standard and a method for designing high-level navigation APIs for Flutter. 
 
 # Motivation
 The Navigator 2.0 API in Flutter provides many desirable enhancements on the original Navigator API, but it’s also considered to be complex and hard to use by Flutter users. To simplify Navigator 2.0, the Flutter user community has started experimenting with alternate APIs. Flutter’s DevRel team has also explored potential simplifications via an experimental package called [page_router](https://github.com/johnpryan/page_router). We would like to make sure these explorations are fruitful and converging on an API that makes common navigation patterns straightforward to implement. To achieve this outcome, we are following the [User-Centered Design](https://www.usability.gov/what-and-why/user-centered-design.html) process to create a high-level navigation API for Flutter.
 
 # Goals
-* Create or endorse an easy-to-use package for implementing common navigation patterns, especially for use cases on the web. 
+* Design or endorse an easy-to-use package for implementing common navigation patterns, especially for use cases on the web. 
 * Establish a model API design process for Flutter’s future development
+
+# Non-goals
+
+In this project, we are not pursuing the following goals, but they remain a possibility in the future:
+* Making the page_router package production-ready
+* Changing the existing Navigator 2.0 API
 
 # Planned work
   
@@ -52,7 +58,7 @@ Deliverable: Research report with recommendations on API and documentation impro
 
 You can contribute to the project in the following ways:
 
-1. Suggest a navigation package for us to study. We're aware of the following packages: auto_route, beamer, and flouter. 
+1. Suggest a navigation package for us to study. We're aware of the following packages: auto_route, beamer, flouter. 
 
 2. Contribute code snippets for one or more navigation scenarios.
 
