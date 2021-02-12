@@ -58,7 +58,7 @@ Deliverable: Research report with recommendations on API and documentation impro
 
 You can contribute to the project in the following ways:
 
-1. Suggest a navigation package for us to study. We're aware of the following packages: auto_route, beamer, flouter. 
+1. Suggest a navigation package for us to study. We're aware of the following packages: [auto_route](https://github.com/Milad-Akarie/auto_route_library), [beamer](https://pub.dev/packages/beamer), [flouter](https://github.com/Kleak/flouter), and [flit_router](https://github.com/polyflection/flit_router). 
 
 2. Contribute code snippets for one or more navigation scenarios.
 
