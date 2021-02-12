@@ -24,13 +24,13 @@ We will create a set of app navigation scenarios, specified as storyboards, whic
 
 Status: work-in-progress
 
-Deliverable: Navigation scenario storyboards
+Deliverable: [Navigation scenario storyboards](https://github.com/flutter/uxr/files/5953028/PUBLIC.Flutter.Navigator.API.Scenarios.-.Storyboards.pdf)
 
 ## 2. Code snippets writing and critique
 
 We will write snippets for the common scenarios identified in the previous activity using one or more proposed high-level navigation and routing APIs. We’ll then critically examine the snippets based on an API usability framework to identify pros and cons of the APIs used. 
 
-Status: TODO
+Status: work-in-progress
 
 Deliverables: 
 * Code snippets for 3 - 5 scenarios for each navigation package examined
