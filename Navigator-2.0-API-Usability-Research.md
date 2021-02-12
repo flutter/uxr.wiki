@@ -38,9 +38,9 @@ Deliverables:
 
 ## 3. API usage walkthrough study
 
-We will recruit Flutter users to participate in a study where they will read code snippets written for a set of common navigation scenarios identified in the previous step using the page_router package. We might also include snippets written with a 3p package for the same scenarios for the purpose of making comparisons in this study. 
+We will recruit Flutter users to participate in a study where they will read code snippets written for a set of common navigation scenarios identified in the previous step using the page_router package. We might also include snippets written with a 3p package for the same scenarios for the purpose of making comparisons in this study. The general methodology is described in [this paper](https://ecs.wgtn.ac.nz/foswiki/pub/Events/PLATEAU/2010Program/plateau10-ocallaghan.pdf).
 
-Status: TODO
+Status: planning
 
 Deliverable: Research report with recommendations on API and documentation improvements
 
