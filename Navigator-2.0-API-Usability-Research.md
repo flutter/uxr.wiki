@@ -58,8 +58,8 @@ Deliverable: Research report with recommendations on API and documentation impro
 
 You can contribute to the project in the following ways:
 
-1. Suggest a navigation package for us to study. We're aware of the following packages: [auto_route](https://github.com/Milad-Akarie/auto_route_library), [beamer](https://pub.dev/packages/beamer), [flouter](https://github.com/Kleak/flouter), and [flit_router](https://github.com/polyflection/flit_router). 
+1. Suggest a navigation package for us to study. We're aware of the following packages: [auto_route](https://github.com/Milad-Akarie/auto_route_library), [beamer](https://pub.dev/packages/beamer), [flouter](https://github.com/Kleak/flouter), [flit_router](https://github.com/polyflection/flit_router), and [vrouter](https://pub.dev/packages/vrouter). 
 
-2. Contribute code snippets for one or more navigation scenarios.
+2. Contribute code snippets for one or more navigation scenarios (https://github.com/flutter/uxr/issues/9).
 
-3. Engage in [discussions](https://github.com/flutter/uxr/issues?q=is%3Aissue+is%3Aopen+label%3Anav2-api) about research findings and API design proposals.
+3. Engage discussions about API design proposals and research results in this repo's [Issues section](https://github.com/flutter/uxr/issues?q=is%3Aissue+is%3Aopen+label%3Anav2-api) and the [`#router-research` channel](https://discord.com/channels/608014603317936148/813579416264507422) on the Discord server for Flutter contributors .
