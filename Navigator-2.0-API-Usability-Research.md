@@ -22,19 +22,24 @@ Our design process is [scenario-driven](https://speakerdeck.com/ijansch/scenario
 
 We will create a set of app navigation scenarios, specified as storyboards, which the new API should allow the developer to implement easily. These scenarios should closely match what app users need in their multi-platform Flutter apps (e.g., mobile + web).
 
-Status: work-in-progress
+Status: under review (https://github.com/flutter/uxr/issues/4)
+
+Target completion date: Mar 5, 2021
 
 Deliverable: [Navigation scenario storyboards](https://github.com/flutter/uxr/files/5953028/PUBLIC.Flutter.Navigator.API.Scenarios.-.Storyboards.pdf)
 
-## 2. Code snippets writing and critique
+## 2. Package comparative analysis
 
 We will write snippets for the common scenarios identified in the previous activity using one or more proposed high-level navigation and routing APIs. We’ll then critically examine the snippets based on an API usability framework to identify pros and cons of the APIs used. 
 
-Status: work-in-progress
+Status: work-in-progress (https://github.com/flutter/uxr/issues/7)
+
+Target completion date: Mar 31, 2021
 
 Deliverables: 
-* Code snippets for 3 - 5 scenarios for each navigation package examined
-* API comparative analysis report
+* A package feature comparison chart based on scenarios they support (Feb 26)
+* A descriptive comparison of 2+ packages with snippets implementing common scenarios (Mar 17)
+* A full comparative analysis report with usability evaluations based on a set of rubrics (Mar 31)
 
 ## 3. API usage walkthrough study
 
@@ -42,15 +47,17 @@ We will recruit Flutter users to participate in a study where they will read cod
 
 Status: planning
 
+Target completion date: Apr 30, 2021
+
 Deliverable: Research report with recommendations on API and documentation improvements
 
-## 4. API usability testing + concept mapping
+## 4. API usability testing + concept mapping (Optional)
 
 After iterating on the API design based on user feedback from the walkthrough study, we will evaluate how well the user can learn the API, build a mental model of how it works, and write new code against a set of requirements using the API. 
 
 API usability testing simulates the process of learning a new API for the first time to implement a realistic feature and it offers an opportunity for the API designer to observe the participant’s thought process. 
 
-Status: TODO
+Status: No started
 
 Deliverable: Research report with recommendations on API and documentation improvements
 
