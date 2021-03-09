@@ -30,7 +30,7 @@ Deliverable: [Navigation scenario storyboards](https://github.com/flutter/uxr/fi
 
 ## 2. Package comparative analysis
 
-We will write snippets for the common scenarios identified in the previous activity using one or more proposed high-level navigation and routing APIs. We’ll then critically examine the snippets based on an [API usability framework](API Usability Evaluation Guide) to identify pros and cons of the APIs used. 
+We will write snippets for the common scenarios identified in the previous activity using one or more proposed high-level navigation and routing APIs. We’ll then critically examine the snippets based on an [API usability framework](wiki/API-Usability-Evaluation-Guide) to identify pros and cons of the APIs used. 
 
 Status: work-in-progress (https://github.com/flutter/uxr/issues/7)
 
