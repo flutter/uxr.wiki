@@ -9,6 +9,7 @@ We will focus on the following 7 dimensions in our evaluation:
 *   _Premature commitment_: does the API require the programmer to make some upfront decisions which are hard to reverse?
 *   _Abstraction level_: does the API allow the programmer to achieve a set of common goals with just a few components or many building blocks?   
 *   _Viscosity_: does the API allow the programmer to make changes to their code easily? Is there a “domino effect” when refactoring code?
+*  _Work-step unit_: how concise the code is for implementing common API usage scenarios.
 
 The rest of the document describes how to assess each dimension.
 
