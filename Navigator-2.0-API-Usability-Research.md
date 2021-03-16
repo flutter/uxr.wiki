@@ -26,7 +26,7 @@ Status: under review (https://github.com/flutter/uxr/issues/4)
 
 Target completion date: Mar 5, 2021
 
-Deliverable: [Navigation scenario storyboards](https://github.com/flutter/uxr/files/5953028/PUBLIC.Flutter.Navigator.API.Scenarios.-.Storyboards.pdf)
+Deliverable: [Navigation scenario storyboards](https://github.com/flutter/uxr/blob/master/nav2-usability/storyboards/)
 
 ## 2. Package comparative analysis
 
