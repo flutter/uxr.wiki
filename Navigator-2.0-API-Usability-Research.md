@@ -22,15 +22,15 @@ Our design process is [scenario-driven](https://speakerdeck.com/ijansch/scenario
 
 We will create a set of app navigation scenarios, specified as storyboards, which the new API should allow the developer to implement easily. These scenarios should closely match what app users need in their multi-platform Flutter apps (e.g., mobile + web).
 
-Status: under review (https://github.com/flutter/uxr/issues/4)
+Status: Completed on Mar 16, 2021
 
-Target completion date: Mar 5, 2021
+Discussion: https://github.com/flutter/uxr/issues/4
 
-Deliverable: [Navigation scenario storyboards](https://github.com/flutter/uxr/files/5953028/PUBLIC.Flutter.Navigator.API.Scenarios.-.Storyboards.pdf)
+Deliverable: [Navigation scenario storyboards](https://github.com/flutter/uxr/blob/master/nav2-usability/storyboards/)
 
 ## 2. Package comparative analysis
 
-We will write snippets for the common scenarios identified in the previous activity using one or more proposed high-level navigation and routing APIs. We’ll then critically examine the snippets based on an API usability framework to identify pros and cons of the APIs used. 
+We will write snippets for the common scenarios identified in the previous activity using one or more proposed high-level navigation and routing APIs. We’ll then critically examine the snippets based on an [[API usability framework|API-Usability-Evaluation-Guide]] to identify pros and cons of the APIs used. 
 
 Status: work-in-progress (https://github.com/flutter/uxr/issues/7)
 
