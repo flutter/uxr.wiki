@@ -24,11 +24,17 @@ Role expressiveness is about how well the API’s names and usage communicate wh
 
 1. Select a scenario from our common scenario catalog
 2. Examine a code snippet implementing that scenario using the API in question
-3. Try to summarize what each code block does in your own words. When reading code that uses the API, was it easy to tell what each section of the code does? Why? Which were the parts that were more difficult to interpret?
-    ```
+3. Try to summarize what each code block does in your own words. When reading code that uses the API, was it easy to tell what each section of the code does? Why? Which were the parts that were more difficult to interpret? Use the following table as an example. 
 
-    ```
 
+Line# | Code block | What it does | Difficulty to interpret<sup>*</sup>
+-- | -- | -- | --
+19 | Book | Defining a data model for a book | Transparent
+50 | BooksApp | Boilerplate for creating a StatefulWidget | Transparent
+55 | _BooksAppState | Building the main UI of BooksApp. Creating a MaterialApp using this new .router constructor.Questions:What does the BookRouterDelegate do?And what about the BookRouteInformationParser? Where is the actual UI building logic for this Material app? | Plausible
+... | ... | ...
+
+<sup>*</sup> The scale for "difficulty to interpret" is available in Assessment Results.
 
 4. When reading the code, how often do you feel you need to check a class or a method’s API reference to understand what it does?
     *   Frequently
@@ -42,9 +48,15 @@ Role expressiveness is about how well the API’s names and usage communicate wh
 Overall rating: 
 
 *   **Transparent**: the code can be interpreted correctly _without_ reading documentation
+*   Between **Transparent** and **Plausible**
 *   **Plausible**: the code can be interpreted correctly _after_ reading documentation
+*   Between **Plausible** and **Opaque**
 *   **Opaque**: the code _cannot_ be interpreted correctly after reading documentation
 
+Additional comments about your rating:
+
+```
+```
 
 ## Domain Correspondence
 
@@ -55,17 +67,19 @@ Domain correspondence refers to how well the API maps to concepts the programmer
 
 Domain correspondence can be assessed via a concept mapping exercise, following these steps:
 
-1. Describe a specific app usage scenario from the end-user’s perspective
-2. Describe the same scenario in generic technical terms
+1. Select an app usage scenario from the storyboards
+2. Describe the same scenario in generic technical terms. Imagine you’re writing your app’s requirements doc.
 3. Examine a code snippet implementing that scenario using the API in question
 4. Identify classes and methods exposed by the API
-5. Discuss how related those classes and methods are to the generic technical terms in step 2.  (For example, if an API for file I/O exposes a File class, does that map well to your understanding of a file?)
+5. Discuss how related those classes and methods are to the generic technical terms in step 2 (For example, if an API for file I/O exposes a File class, does that map well to your understanding of a file?). Using the following table as a template for your analysis.
 
-    ```
+Generic concept | API concept | Comments
+-- | -- | --
+Navigation System | Navigator, Router | There are two classes for configuring the app’s navigation system. The differences between Router and Navigator are not obvious at a glance.
+... | ... | ...
 
-    ```
 
-6. When considering an app usage scenario, was it easy to map from that scenario to API code?
+6. Was it easy to map concepts from that scenario to specific APIs?
    * Very easy
    * Somewhat easy
    * Somewhat hard
@@ -77,10 +91,15 @@ Domain correspondence can be assessed via a concept mapping exercise, following 
 Overall rating: 
 
 *   **Direct**: the mapping makes sense _without_ reading documentation
+*   Between **Direct** and **Plausible**
 *   **Plausible**: the mapping makes sense _after_ reading documentation
+*   Between **Plausible** and **Arbitrary**
 *   **Arbitrary**: the mapping does _not_ make sense even after reading documentation
 
+Additional comments about your rating:
 
+```
+```
 ## Consistency
 
 Consistency in an API allows users to make use of what they have learned about how one part of the API works when they start working with another, similar part of the API. There are two aspects of API consistency we need to consider: within-API consistency and cross-API consistency. They are further explained in the assessment procedure.
@@ -113,11 +132,16 @@ Cross-API consistency
 ### Assessment results
 
 Overall rating: 
-*   **Full**: API achieves a high-level of both within-API consistency and cross-API consistency 
+*   **Full**: API achieves a high-level of both within-API consistency and cross-API consistency
+*   Between **Full** and **Core**
 *   **Core**: API achieves a high-level of within-API consistency
+*   Between **Core** and **Arbitrary**
 *   **Arbitrary**: API fails to achieve a high-level of within-API consistency nor cross-API consistency
 
+Additional comments about your rating:
 
+```
+```
 
 ## Premature commitment
 
@@ -129,11 +153,12 @@ This dimension assesses the consequences of making premature decisions in API us
 
 1. Select a scenario from our common scenario catalog
 2. Examine a code snippet implementing that scenario using the API in question
-3. List all the choices the developer needs to make when writing this snippet. Draw a decision tree if applicable.
+3. List all the choices the developer needs to make when writing this snippet. Draw a decision tree if applicable. Below is an example: 
 
-    ```
-
-    ```
+    Line# | Choice | Implications
+    -- | -- | --
+    [39](https://github.com/flutter/uxr/blob/master/nav2-usability/scenario-code/deeplink-pathparam/router.dart#L39) | Using MaterialApp vs. MaterialApp.router | To support deep linking, the app must use MaterialApp.router. If the developer chose MaterialApp initially, a substantial amount of refactoring will be required to switch the constructor to MaterialApp.router, as described in [this article](https://medium.com/flutter/learning-flutters-new-navigation-and-routing-system-7c9068155ade#9ce8).
+    ... | ... | ...
 
 
 4. Describe how the developer is supposed to determine what to do next at any branching point in the decision tree drawn at the previous step.
@@ -146,6 +171,8 @@ This dimension assesses the consequences of making premature decisions in API us
 5. Was it obvious that you needed to make those decisions or did you learn about this through trial and error?
    * It was obvious
    * I had to learn through trial and error
+   * I had to learn it by reading a full tutorial
+
 6. If the developer made a bad choice, what does the developer need to do to recover from that? Was the effort of reversing a bad choice reasonable?
 
     ```
@@ -160,11 +187,16 @@ This dimension assesses the consequences of making premature decisions in API us
 
 Overall rating:
 
-*   **Minor Reversible**: If the API presents the user with a small number of choices about how to accomplish some goal and if the differences between any alternatives are minimal
-*   **Major Reversible**: If the API presents the user with a significant number of choices about how to accomplish some goal and if the differences between the alternatives are minimal
-*   **Arbitrary**: If the API presents the user with a significant number of choices about how to accomplish some goal and if the differences between the alternatives are significant
+*   **Minor Reversible**: The API presents the user with a small number of choices about how to accomplish some goal and the differences between any alternatives are minimal
+*   Between **Minor Reversible** and **Major Reversible**
+*   **Major Reversible**: The API presents the user with a significant number of choices about how to accomplish some goal or the differences between the alternatives are significant
+*   Between **Major Reversible** and **Arbitrary**
+*   **Arbitrary**: The API presents the user with a significant number of choices about how to accomplish some goal and the differences between the alternatives are significant
 
+Additional comments about your rating:
 
+```
+```
 
 
 ## Abstraction Level
@@ -199,11 +231,46 @@ This dimension is a measure of the type and number of abstractions that the deve
 Overall rating:
 
 *   **Aggregate**: I was able to use one component to achieve a set of goals
+*   Between **Aggregate** and **Coordinated**
 *   **Coordinated**: multiple classes need to be used together to achieve a particular user goal, but it’s easy to discover what else is needed from a single entry point. 
+*   Between **Coordinated** and **Primitive**
 *   **Primitive**: Individual components exposed by the API do not map on to unique user tasks and it’s hard to find what is needed to accomplish a user task. 
 
+Additional comments about your rating:
 
+```
+```
 
+## Work-step Unit 
+
+This dimension is about how concise the code is for implementing common API usage scenarios.
+
+### Assessment procedure
+
+1. Select a scenario from our common scenario catalog
+2. Examine a code snippet implementing the main navigation tasks in the scenario using the API
+3. Count the lines of code for implementing that task
+4. How would you describe the amount of code that you had to write for the task? Did you have to write more code than you expected or did you have to write less code? Please explain. 
+
+    ```
+
+    ```
+5. Repeat the above for another scenario 
+
+### Assessment results
+
+Overall rating: 
+
+*   **Local Incremental**: the amount of code for accomplishing a task is proportional to the size of the task, and the code is completely contained within one local code block.
+*   Between **Local Incremental** and **Functional Chunk**
+*   **Functional Chunk**: code for accomplishing a task is not local, but in clearly connected code blocks (e.g., via a call back function)
+*   Between **Functional Chunk** and **Parallel Components**
+*   **Parallel Components**: the amount of code for accomplishing a task is out of proportion, and the code also spreads across multiple code blocks or classes. 
+
+Additional comments about your rating:
+
+```
+```
 
 ## Viscosity
 
@@ -237,33 +304,17 @@ API viscosity measures the resistance to change of code written using a particul
 Overall rating:
 
 *   **Low**: the changes are local and small. 
+*   Between **Low** and **Medium**
 *   **Medium**: the changes spread out in a few different code blocks but they do not affect the app architecture.
+*   Between **Medium** and **High**
 *   **High**: the changes require adjustment of the app architecture or they are large enough to be characterized as having a “domino effect” from a seemingly simple user-facing change.
 
+Additional comments about your rating:
 
-## Work-step Unit 
+```
+```
 
-This dimension is about how concise the code is for implementing common API usage scenarios.
 
-### Assessment procedure
-
-1. Select a scenario from our common scenario catalog
-2. Examine a code snippet implementing the main navigation tasks in the scenario using the API
-3. Count the lines of code for implementing that task
-4. How would you describe the amount of code that you had to write for the task? Did you have to write more code than you expected or did you have to write less code? Please explain. 
-
-    ```
-
-    ```
-5. Repeat the above for another scenario 
-
-### Assessment results
-
-Overall rating: 
-
-*   **Local Incremental**: the amount of code for accomplishing a task is proportional to the size of the task, and the code is completely contained within one local code block.
-*   **Functional Chunk**: code for accomplishing a task is not local, but in clearly connected code blocks (e.g., via a call back function)
-*   **Parallel Components**: the amount of code for accomplishing a task is out of proportion, and the code also spreads across multiple code blocks or classes. 
 
 # Additional dimensions
 
