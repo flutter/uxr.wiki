@@ -280,23 +280,42 @@ API viscosity measures the resistance to change of code written using a particul
 
 1. Select a scenario from our common scenario catalog
 2. Examine a code snippet implementing that scenario using the API in question
-3. Introduce a requirement change to the scenario. In the context of routing, this could be changing a route, adding a sub-menu, adding a 404 page, re-organizing pages on a site, etc.
-4. Examine the code snippet rewritten to reflect the change. 
-5. Count the amount of changes using diff tools
-6. When you need to make changes to code that you have written using the API, how easy was it to make the change? Why?
+3. Introduce requirement changes to the scenario. In the context of the routing API research, you can select 1-2 changes for each scenario from the list below:
+
+   * Deep linking by path parameter 
+     * Adding a new route (e.g., a settings page)
+     * Deleting a route
+     * Changing the destination of a route
+     * Changing the path pattern (i.g., change ‘/books/’ to ‘/items/’ )
+     * Adding a query parameter to the route
+
+   * Sign-in
+     * Splitting the sign-in screen into two steps, username and password.
+     * Adding a two-factor verification screen
+
+   * Nested routing
+     * Changing page transition animations between views in an inner route
+     * Moving code of an inner route to a separate library, so a separate team can work on it
+     * Unnesting a route (i.e. promoting a secondary section to a primary section)
+
+
+4. Try revising the code snippet to reflect the requirement change
+5. Examine the code snippet rewritten to reflect the change. 
+6. Count the amount of changes using diff tools
+7. When you need to make changes to code that you have written using the API, how easy was it to make the change? Why?
 
     ```
 
     ```
 
 
-7. Are there particular changes that were more difficult or especially difficult to make in your code? Which ones?
+8. Are there particular changes that were more difficult or especially difficult to make in your code? Which ones?
 
     ```
 
     ```
 
-8. Repeat the above steps for another scenario
+9. Repeat the above steps for another scenario
 
 
 ### Assessment results
