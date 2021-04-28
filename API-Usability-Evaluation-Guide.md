@@ -25,7 +25,7 @@ Role expressiveness is about how well the API’s names and usage communicate wh
 
 1. Select a scenario from our common scenario catalog
 2. Examine a code snippet implementing that scenario using the API in question
-3. Try to summarize what each code block does in your own words. When reading code that uses the API, was it easy to tell what each section of the code does? Why? Which were the parts that were more difficult to interpret? Use the following table as an example. 
+3. Try to summarize what each code block does in your own words. (While the goal is to cover every class in the snippet that is directly related to the scenario, it’s okay to skip the ones that simply define a data model or a page scaffolding.) is  When reading code that uses the API, was it easy to tell what each section of the code does? Why? Which were the parts that were more difficult to interpret? Use the following table as an example. 
 
 
 Line# | Code block | What it does | Difficulty to interpret<sup>*</sup>
