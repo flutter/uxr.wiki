@@ -3,13 +3,14 @@ This document defines a set of rubrics for evaluating the usability of routing A
 # Core dimensions
 We will focus on the following 7 dimensions in our evaluation:
 
-*   _Role expressiveness_: do the API names clearly communicate what the APIs do?
-*   _Domain correspondence_: does the API directly map the concepts the programmer thinks in the application domain?
-*   _Consistency_: is the API consistent with its own surface and across the API surface of the framework?
-*   _Premature commitment_: does the API require the programmer to make some upfront decisions which are hard to reverse?
-*   _Abstraction level_: does the API allow the programmer to achieve a set of common goals with just a few components or many building blocks?   
-*   _Viscosity_: does the API allow the programmer to make changes to their code easily? Is there a “domino effect” when refactoring code?
-*  _Work-step unit_: how concise is the code for implementing common API usage scenarios?
+*   [_Role expressiveness_](#role-expressiveness): do the API names clearly communicate what the APIs do?
+*   [_Domain correspondence_](#domain-correspondence): does the API directly map the concepts the programmer thinks in the application domain?
+*   [_Consistency_](#domain-correspondence): is the API consistent with its own surface and across the API surface of the framework?
+*   [_Premature commitment_](#premature-commitment): does the API require the programmer to make some upfront decisions which are hard to reverse?
+*   [_Abstraction level_](#abstraction-level): does the API allow the programmer to achieve a set of common goals with just a few components or many building blocks?   
+*  [_Work-step unit_](#work-step-unit): how concise is the code for implementing common API usage scenarios?
+*   [_Viscosity_](#viscosity): does the API allow the programmer to make changes to their code easily? Is there a “domino effect” when refactoring code?
+
 
 The rest of the document describes how to assess each dimension.
 
