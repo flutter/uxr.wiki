@@ -1,5 +1,5 @@
 # TL; DR 
-This project aims to establish a usability standard and a method for designing high-level navigation APIs for Flutter. If you have any feedback after reading this page, please post your comments to [this issue](https://github.com/flutter/uxr/issues/6).
+This project aims to establish a usability standard and a method for designing high-level navigation APIs for Flutter. If you have any feedback after reading this page, please post your comments to [this issue](https://github.com/flutter/uxr/issues/6). The latest status of this project can be found in [issue #31](https://github.com/flutter/uxr/issues/31) 
 
 # Motivation
 The Navigator 2.0 API in Flutter provides many desirable enhancements on the original Navigator API, but it’s also considered to be complex and hard to use by Flutter users. To simplify Navigator 2.0, the Flutter user community has started experimenting with alternate APIs. Flutter’s DevRel team has also explored potential simplifications via an experimental package called [page_router](https://github.com/johnpryan/page_router). We would like to make sure these explorations are fruitful and converging on an API that makes common navigation patterns straightforward to implement. To achieve this outcome, we are following the [User-Centered Design](https://www.usability.gov/what-and-why/user-centered-design.html) process to create a high-level navigation API for Flutter.
@@ -34,20 +34,16 @@ We will write snippets for the common scenarios identified in the previous activ
 
 Status: work-in-progress (https://github.com/flutter/uxr/issues/7)
 
-Target completion date: Mar 31, 2021
-
 Deliverables: 
-* A package feature comparison chart based on scenarios they support (Feb 26)
-* A descriptive comparison of 2+ packages with snippets implementing common scenarios (Mar 17)
-* A full comparative analysis report with usability evaluations based on a set of rubrics (Mar 31)
+* A package feature [comparison chart](https://github.com/flutter/uxr/blob/master/nav2-usability/comparative-analysis/README.md) based on scenarios they support
+* A descriptive comparison of 2+ packages with snippets implementing common scenarios
+* A full comparative analysis report with usability evaluations based on a set of rubrics
 
 ## 3. API usage walkthrough study
 
 We will recruit Flutter users to participate in a study where they will read code snippets written for a set of common navigation scenarios identified in the previous step using the page_router package. We might also include snippets written with a 3p package for the same scenarios for the purpose of making comparisons in this study. The general methodology is described in [this paper](https://ecs.wgtn.ac.nz/foswiki/pub/Events/PLATEAU/2010Program/plateau10-ocallaghan.pdf).
 
-Status: planning (Pilot sessions completed: https://github.com/flutter/uxr/issues/40)
-
-Target completion date: Apr 30, 2021
+Status: pilot sessions completed ([summary](https://github.com/flutter/uxr/issues/40))
 
 Deliverable: Research report with recommendations on API and documentation improvements
 
@@ -69,4 +65,4 @@ You can contribute to the project in the following ways:
 
 2. Contribute code snippets for one or more navigation scenarios (https://github.com/flutter/uxr/issues/9).
 
-3. Engage discussions about API design proposals and research results in this repo's [Issues section](https://github.com/flutter/uxr/issues?q=is%3Aissue+is%3Aopen+label%3Anav2-api) and the [`#router-research` channel](https://discord.com/channels/608014603317936148/813579416264507422) on the Discord server for Flutter contributors .
+3. Engage discussions about API design proposals and research results in this repo's [Discussions section](https://github.com/flutter/uxr/discussions/categories/routing-api-research) and the [#router-research channel](https://discord.com/channels/608014603317936148/813579416264507422) on the Discord server for Flutter contributors .
