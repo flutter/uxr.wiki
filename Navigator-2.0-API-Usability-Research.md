@@ -1,6 +1,8 @@
 # TL; DR 
 This project aims to establish a usability standard and a method for designing high-level navigation APIs for Flutter. If you have any feedback after reading this page, please post your comments to [this issue](https://github.com/flutter/uxr/issues/6). The latest status of this project can be found in [issue #31](https://github.com/flutter/uxr/issues/31). This project is also referred to as Routing API Research. 
 
+Update on Sep 2, 2021: We've published the [research report](https://github.com/flutter/uxr/raw/master/nav2-usability/Flutter%20routing%20packages%20usability%20research%20report.pdf) (PDF). You can leave your comments or questions in this [discussion thread](https://github.com/flutter/uxr/discussions/71).  
+
 # Motivation
 The Navigator 2.0 API in Flutter provides many desirable enhancements on the original Navigator API, but it’s also considered to be complex and hard to use by Flutter users. To simplify Navigator 2.0, the Flutter user community has started experimenting with alternate APIs. Flutter’s DevRel team has also explored potential simplifications via an experimental package called [page_router](https://github.com/johnpryan/page_router). We would like to make sure these explorations are fruitful and converging on an API that makes common navigation patterns straightforward to implement. To achieve this outcome, we are following the [User-Centered Design](https://www.usability.gov/what-and-why/user-centered-design.html) process to create a high-level navigation API for Flutter.
 
