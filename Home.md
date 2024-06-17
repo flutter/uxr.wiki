@@ -1,1 +1,1 @@
-This wiki is used to host project documents, including research briefs, plans, testing materials, and reports. 
+This page has migrated to https://github.com/flutter/uxr/blob/master/docs/README.md
